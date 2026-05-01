@@ -1,0 +1,1 @@
+Long-form speech recognition with speaker and timestamp segments using Microsoft's VibeVoice-ASR.

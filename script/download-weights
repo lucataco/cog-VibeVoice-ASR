@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python - <<'PY'
+from predict import download_weights
+
+download_weights()
+PY

@@ -1,0 +1,13 @@
+checkpoints/
+checkpoints.tmp/
+model.tar
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+*.pyc
+.env
+.env.*
+.git/

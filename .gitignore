@@ -1,0 +1,57 @@
+# Cog and generated build artifacts
+.cog/
+.cog-temp/
+.cog-build/
+model.tar
+
+# Downloaded model weights and checkpoints
+checkpoints/
+checkpoints.tmp/
+weights/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime output
+output/
+outputs/
+tmp/
+temp/
+*.log
